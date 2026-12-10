@@ -52,7 +52,7 @@ public class LogicaTicket {
 
         sb.append("--------------------------------------\n");
         sb.append(String.format(Locale.US, "Subtotal:          %7.2f € %n", subtotal));
-        sb.append(String.format(Locale.US, "IVA (%.0f%%):          %7.2f € %n", tasaIva * 100, iva));
+        sb.append(String.format(Locale.US, "IVA (%.0f%%):         %7.2f € %n", tasaIva * 100, iva));
         sb.append(String.format(Locale.US, "TOTAL A PAGAR:     %7.2f € %n", total));
         sb.append("======================================");
 
