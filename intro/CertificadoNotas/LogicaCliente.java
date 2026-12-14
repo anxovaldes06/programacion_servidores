@@ -40,7 +40,8 @@ public class LogicaCliente {
             double nota = Double.parseDouble(sc.nextLine().replace(",", "."));
             lista.add(new Asignatura(asig2DAM[i], 2, nota));
         }
-
+        sc.close();
         return lista;
     }
+    
 }
